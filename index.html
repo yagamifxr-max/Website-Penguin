@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kedai Penguin Antartika</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#">
+      <span aria-hidden="true">🐧</span>
+      <span>KEDAI PENGUIN<small>ANTARTIKA</small></span>
+    </a>
+
+    <nav aria-label="Navigasi utama">
+      <a href="#menu">Menu</a>
+      <a href="#penguin">Penguin kami</a>
+    </nav>
+
+    <div class="cart" aria-live="polite">
+      🧺 <span id="cart-count">0</span> item
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Kedai hangat di tengah Antartika</p>
+        <h1>Di luar dingin.<br /><span>Di sini kenyang.</span></h1>
+        <p>
+          Makanan hangat buat nemenin kamu melewati badai salju.
+          ci gendut kepala koki, tester nandutdutdut!
+        </p>
+        <a class="button" href="#menu">Lihat menu ↓</a>
+      </div>
+
+      <div class="penguin-photos" id="penguin">
+        <figure class="photo photo-gray">
+          <img src="ci nandutdutdut.jpeg" alt="nandutdutdut, penguin abu-abu">
+          <figcaption>nandutdutdut <span>si abu-abu</span></figcaption>
+        </figure>
+
+        <figure class="photo photo-black">
+          <img src="ci gendut.jpeg" alt="Ci gendut, penguin berbulu hitam">
+          <figcaption>Ci gendut <span>si bulu hitam</span></figcaption>
+        </figure> 
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Menu kedai</p>
+          <h2>Isi perut, lawan dingin.</h2>
+        </div>
+        <p>Menu favorit dari dapur kecil kami di Antartika.</p>
+      </div>
+
+      <div class="filters" aria-label="Filter menu">
+        <button class="filter active" data-filter="semua" type="button">Semua</button>
+        <button class="filter" data-filter="makanan" type="button">Makanan</button>
+        <button class="filter" data-filter="camilan" type="button">Camilan</button>
+        <button class="filter" data-filter="minuman" type="button">Minuman</button>
+      </div>
+
+      <div class="menu-grid" id="menu-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>🐧 Kedai Penguin Antartika</span>
+    <span>Dimasak hangat di tengah lautan es.</span>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
